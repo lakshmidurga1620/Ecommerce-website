@@ -25,7 +25,11 @@ app.use('/api/cart',cartRouter)
 app.use('/api/order',orderRouter)
 
 app.get('/',(req,res)=>{
-    res.send("API Working")
+    res.send("LAKSHMI TEST SERVER")
+})
+
+app.get('/api/product/list', (req, res) => {
+    res.send("PRODUCT ROUTE WORKING")
 })
 // start express server
 app.listen(port, ()=> console.log('Server started on PORT : '+ port))
